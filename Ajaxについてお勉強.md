@@ -3,7 +3,7 @@
 
 - 非同期通信（Ajaxが行える通信方法）
 
-# Ajaxの構成
+# Ajax：Asynchronous JavaScript + XML の構成
 ### ◇ DOM
 Ajaxを使って動的なWebページを作成するときに、HTML・XML上のどの要素を変更するかを指定します。そこでDOMはHTMLやXMLを「ツリー構造」として展開し、アプリケーション側に文章の情報を伝え、加工や変更をしやすくするものです。
 
