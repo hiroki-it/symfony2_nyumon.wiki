@@ -17,5 +17,7 @@ Ajaxを使って動的なWebページを作成するときに、HTML・XML上の
 1. 処理結果をJSONやXMLなどの形式でレスポンス
 1. レスポンスを受けて、DOMでページを更新
 
+![Ajaxの処理フロー](https://user-images.githubusercontent.com/42175286/58467340-6741cb80-8176-11e9-9692-26e6401f1de9.png)
+
 引用１：初心者目線でAjaxの説明，https://qiita.com/hisamura333/items/e3ea6ae549eb09b7efb9  
 引用２：insyte，https://www.insyteconsultancyservices.com/ajax-dom.html
